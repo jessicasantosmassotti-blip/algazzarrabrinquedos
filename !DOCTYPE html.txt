@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ALGAAZZARRA & RÔRÔ - Brinquedos e Decorações para Festas</title>
+
+<!-- SEO Meta Tags -->
+<meta name="description" content="ALGAAZZARRA e RÔRÔ: locação de brinquedos e decoração para festas. Diversão garantida com entrega e montagem opcional. Contato via WhatsApp e Instagram."/>
+<meta name="keywords" content="locação brinquedos, decoração festas, festa infantil, pula pula, piscina de bolinhas, decoração balões, pebolim, basquete, RÔRÔ, ALGAAZZARRA"/>
+<meta name="robots" content="index, follow" />
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0; padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  header {
+    background-color: #0057b7;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+  }
+  header h1 {
+    font-size: 3em;
+    margin: 0;
+    letter-spacing: 3px;
+  }
+  nav {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    padding: 15px 0;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+  }
+  nav a:hover, nav a:focus {
+    color: #ff6b6b;
+    outline: none;
+  }
+  section {
+    max-width: 1200px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.1);
+  }
+  h2 {
+    color: #0057b7;
+    margin-bottom: 15px;
+  }
+  .brands-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 40px;
+    gap: 40px;
+  }
+  .brand {
+    flex: 1 1 450px;
+    background-color: #fefefe;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  .brand img {
+    max-width: 280px;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.15);
+  }
+  .brand h3 {
+    font-size: 2em;
+    color: #ff6b6b;
+    margin: 10px 0 5px;
+  }
+  .brand p {
+    font-size: 1.1em;
+    margin: 10px 0 15px;
+    color: #555;
+  }
+  .contact {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #333;
+  }
+  .contact span {
+    color: #ff6b6b;
+  }
+  .qr-code {
+    margin-top: 20px;
+  }
+  footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 12px 10px;
+    font-size: 0.9em;
+    margin-top: 30px;
+  }
+  /* Serviços específicos */
+  .service {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+  }
+  .service img {
+    max-width: 320px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    flex-shrink: 0;
+  }
+  .service .desc {
+    flex: 1;
+    min-width: 220px;
+  }
+  .service h3 {
+    margin-top: 0;
+    color: #0057b7;
+  }
+  /* Formulário */
+  form {
+    max-width: 600px;
+    margin: 30px auto 0;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.12);
+  }
+  form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #0057b7;
+  }
+  form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+  }
+  form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    resize: vertical;
+  }
+  form button {
+    background-color: #ff6b6b;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+  }
+  form button:hover, form button:focus {
+    background-color: #e65555;
+    outline: none;
+  }
+  /* Responsivo */
+  @media (max-width: 768px) {
+    .brands-container {
+      flex-direction: column;
+      align-items: center;
+    }
+    nav {
+      flex-direction: column;
+      gap: 10px;
+    }
+    .service {
+      flex-direction: column;
+    }
+    .service img {
+      max-width: 100%;
+    }
+    form {
+      margin: 20px 15px;
+      padding: 15px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>ALGAAZZARRA & RÔRÔ</h1>
+  <p>Locação de Brinquedos e Decorações para Festas Inesquecíveis</p>
+</header>
+
+<nav>
+  <a href="#locacao-brinquedos">Locação de Brinquedos - ALGAZZARRA</a>
+  <a href="#decoracao-pegue-monte">Decoração Pegue e Monte - RÔRÔ</a>
+  <a href="#decoracao-baloes">Decoração de Balões</a>
+  <a href="#form-orcamento">Solicite Orçamento</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<section id="intro">
+  <h2>Bem-vindo à ALGAAZZARRA e RÔRÔ!</h2>
+  <p>Somos parceiros para tornar a sua festa completa! 
+     A ALGAAZZARRA oferece a locação de brinquedos divertidos e seguros para todas as idades. 
+     A RÔRÔ é especialista em decoração pegue e monte, com diversas opções de decoração para festas, incluindo balões com montagem opcional. Juntos levamos seu evento para outro nível!</p>
+</section>
+
+<section id="brands" class="brands-container">
+
+  <!-- ALGAZZARRA -->
+  <div class="brand" aria-label="Marca Algazzarra - locação de brinquedos">
+      <img src="https://i.imgur.com/pPmZRmK.png" alt="Logotipo Algazzarra - Locação de Brinquedos" />
+      <h3>ALGAAZZARRA</h3>
+      <p><strong>Locação de Brinquedos</strong></p>
+      <p>Oferecemos diversão garantida com nossos brinquedos: Pula Pula, Piscina de Bolinhas, Air Game, Pebolim, Basquete Inflável e muito mais.</p>
+      <p>Entregamos e montamos opcionalmente, facilitando a sua festa.</p>
+      <p class="contact">WhatsApp: <span>(17) 99187-7446</span></p>
+      <div class="qr-code">
+          <img src="https://i.imgur.com/5QZjPxr.png" alt="QR Code Instagram Algazzarra" />
+          <p>@algazzarra.brinquedos</p>
+      </div>
+  </div>
+
+  <!-- RÔRÔ -->
+  <div class="brand" aria-label="Marca RôRô - Decorações para festas">
+      <img src="https://i.imgur.com/cTb6cmK.png" alt="Logotipo RôRô - Decoração para Festas" />
+      <h3>RÔRÔ</h3>
+      <p><strong>Decorações para Festas - Pegue e Monte</strong></p>
+      <p>Decoração criativa e simples para você montar facilmente. Trabalhamos também com decoração de balões — arcos, painéis e centros de mesa com montagem opcional.</p>
+      <p class="contact">WhatsApp: <span>(17) 99663-4930</span></p>
+      <div class="qr-code">
+          <img src="https://i.imgur.com/jYcbBu2.png" alt="QR Code Instagram RôRô Decoração" />
+          <p>@roro.decoracao</p>
+      </div>
+  </div>
+
+</section>
+
+<section id="locacao-brinquedos">
+  <h2>Locação de Brinquedos (ALGAAZZARRA)</h2>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Pula+Pula" alt="Pula Pula" />
+      <div class="desc">
+          <h3>Pula Pula</h3>
+          <p>Brinquedo inflável tradicional, seguro e divertido, ideal para festas infantis em espaços abertos ou fechados.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Piscina+de+Bolinhas" alt="Piscina de Bolinhas" />
+      <div class="desc">
+          <h3>Piscina de Bolinhas</h3>
+          <p>Piscina recheada de bolinhas coloridas que estimula a coordenação motora e a ludicidade das crianças.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Air+Game" alt="Air Game" />
+      <div class="desc">
+          <h3>Air Game</h3>
+          <p>Infláveis para brincadeiras e jogos com obstáculos, proporcionando muita adrenalina e diversão.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Pebolim" alt="Pebolim" />
+      <div class="desc">
+          <h3>Pebolim</h3>
+          <p>Mesa para jogos de pebolim, que incentiva a interação e diversão em festas e eventos.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Basquete+Inflavel" alt="Basquete Inflável" />
+      <div class="desc">
+          <h3>Basquete Inflável</h3>
+          <p>Cesta inflável para arremessos, promove a competição e a alegria entre crianças e adultos.</p>
+      </div>
+  </div>
+</section>
+
+<section id="decoracao-pegue-monte">
+  <h2>Decoração Pegue e Monte (RÔRÔ)</h2>
+  <p>Nossa linha fácil e prática para decorar sua festa com estilo. Kits temáticos que você monta sem complicação, deixando sua festa bonita e personalizada.</p>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Decoração+Pegue+e+Monte" alt="Decoração Pegue e Monte" />
+      <div class="desc">
+          <h3>Decoração Pegue e Monte</h3>
+          <p>Inclui balões, banners, painéis e acessórios para mesas, disponível para aniversários e eventos diversos.</p>
+      </div>
+  </div>
+</section>
+
+<section id="decoracao-baloes">
+  <h2>Decoração de Balões</h2>
+  <p>Especialistas em balões para tornar seu evento colorido e vibrante. Trabalhamos com montagem opcional para garantir que tudo fique perfeito.</p>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Arcos+de+Baloes" alt="Arcos de Balões" />
+      <div class="desc">
+          <h3>Arcos de Balões</h3>
+          <p>Arcos personalizados para a entrada ou área principal da festa. Design que combina cores e temas.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Paineis+de+Baloes" alt="Painéis de Balões" />
+      <div class="desc">
+          <h3>Painéis de Balões</h3>
+          <p>Painéis decorativos para fotos e destaque visual, com formatos exclusivos e personalizados.</p>
+      </div>
+  </div>
+  <div class="service">
+      <img src="https://via.placeholder.com/320x200?text=Centros+de+Mesa" alt="Centros de Mesa com Balões" />
+      <div class="desc">
+          <h3>Centros de Mesa</h3>
+          <p>Decoração charmosa e temática para mesas, valorizando cada espaço da sua festa.</p>
+      </div>
+  </div>
+</section>
+
+<!-- Formulário de Orçamento -->
+<section id="form-orcamento" aria-label="Formulário para solicitar orçamento de brinquedos e decoração">
+  <form action="https://formsubmit.co/seuemail@dominio.com" method="POST">
+    <h2>Solicite seu Orçamento</h2>
+
+    <label for="nome">Nome Completo</label>
+    <input type="text" id="nome" name="nome" required placeholder="Seu nome completo" />
+
+    <label for="telefone">Telefone / WhatsApp</label>
+    <input type="tel" id="telefone" name="telefone" required placeholder="(17) 9xxxx-xxxx" pattern="[\d\s\-\+\(\)]+" />
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" name="email" required placeholder="seu@email.com" />
+
+    <label for="servico">Serviço Interessado</label>
+    <select id="servico" name="servico" required>
+      <option value="">Selecione um serviço</option>
+      <option value="locacao_brinquedos_algazzarra">Locação de Brinquedos - ALGAAZZARRA</option>
+      <option value="decoracao_pegue_monte_roro">Decoração Pegue e Monte - RÔRÔ</option>
+      <option value="decoracao_baloes">Decoração de Balões</option>
+      <option value="outros">Outros (Especifique abaixo)</option>
+    </select>
+
+    <label for="detalhes">Detalhes / Mensagem</label>
+    <textarea id="detalhes" name="detalhes" rows="4" placeholder="Conte-nos mais sobre o evento, data, quantidade e dúvidas..."></textarea>
+
+    <!-- Para garantir que formsubmit.co envie confirmação, inclua este campo -->
+    <input type="hidden" name="_captcha" value="false" />
+    
+    <button type="submit">Enviar Orçamento</button>
+  </form>
+</section>
+
+<section id="contato" tabindex="-1">
+  <h2>Contato</h2>
+  <p>Fale conosco para orçamentos, reservas e personalizações. Estamos prontos para ajudar com a sua festa!</p>
+  <p><strong>ALGAAZZARRA - Locação de Brinquedos</strong></p>
+  <p>WhatsApp: <a href="https://wa.me/5517991877446" target="_blank" rel="noopener">(17) 99187-7446</a></p>
+  <p>Instagram: <a href="https://instagram.com/algazzarra.brinquedos" target="_blank" rel="noopener">@algazzarra.brinquedos</a></p>
+
+  <p><strong>RÔRÔ - Decoração Pegue e Monte</strong></p>
+  <p>WhatsApp: <a href="https://wa.me/5517996634930" target="_blank" rel="noopener">(17) 99663-4930</a></p>
+  <p>Instagram: <a href="https://instagram.com/roro.decoracao" target="_blank" rel="noopener">@roro.decoracao</a></p>
+
+  <p>Email: <a href="mailto:contato@suaempresa.com.br">contato@suaempresa.com.br</a></p>
+</section>
+
+<footer>
+  <p>© 2024 ALGAZZARRA & RÔRÔ - Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
